@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ADDTITUDE PHOTOS — a visual gallery celebrating art, nature, culture and memorable moments.">
+  <meta name="theme-color" content="#071b2b">
+  <title>ADDTITUDE PHOTOS | Art • Culture • Moments</title>
+  <style>
+    /* Generated using AppDeploy UI skill */
+    :root{--ink:#071b2b;--deep:#0b2c40;--sea:#0d5267;--foam:#eaf7f5;--gold:#d9b66f;--muted:#a9c2c8}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--ink);color:var(--foam);font-family:Georgia,'Times New Roman',serif}
+    a{color:inherit;text-decoration:none}
+    .topline{height:5px;background:linear-gradient(90deg,#d9b66f,#4e9aa2,#d9b66f)}
+    header{position:sticky;top:0;z-index:5;background:#071b2beF;border-bottom:1px solid #ffffff1c;backdrop-filter:blur(14px)}
+    nav{max-width:1180px;margin:auto;padding:18px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-size:18px;letter-spacing:.2em;font-weight:bold}.brand span{color:var(--gold)}
+    .navlinks{display:flex;gap:25px;font:12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+    .navlinks a:hover{color:var(--gold)}
+    .hero{min-height:78vh;display:grid;place-items:center;text-align:center;padding:90px 7%;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 30%,#15536b 0%,#0b2c40 38%,#071b2b 78%)}
+    .hero:before,.hero:after{content:"";position:absolute;border:1px solid #d9b66f33;border-radius:50%;width:650px;height:650px;pointer-events:none}
+    .hero:after{width:850px;height:850px}
+    .hero-inner{position:relative;z-index:1;animation:rise 1s ease both}
+    .eyebrow{font:11px Arial,sans-serif;letter-spacing:.38em;text-transform:uppercase;color:var(--gold)}
+    h1{font-size:clamp(42px,8vw,92px);line-height:.98;letter-spacing:.04em;margin:22px 0 18px;font-weight:normal}
+    h1 span{color:var(--gold);font-style:italic}
+    .hero p{font-size:clamp(16px,2vw,20px);color:#c5d9d9;max-width:590px;margin:0 auto 34px;line-height:1.7}
+    .cta{display:inline-block;padding:14px 25px;border:1px solid var(--gold);color:var(--gold);font:11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;transition:.25s}
+    .cta:hover{background:var(--gold);color:var(--ink)}
+    section{max-width:1180px;margin:auto;padding:90px 5%}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:34px}
+    .section-head h2{font-size:clamp(30px,5vw,48px);font-weight:normal;margin:8px 0 0}
+    .section-head p{font:13px Arial,sans-serif;color:var(--muted);max-width:300px;line-height:1.7}
+    .feature{display:grid;grid-template-columns:1.1fr .9fr;gap:38px;align-items:center}
+    .feature img{width:100%;max-height:680px;object-fit:cover;display:block;border:1px solid #d9b66f55;box-shadow:20px 20px 0 #0d526744}
+    .feature-copy .kicker{font:11px Arial,sans-serif;letter-spacing:.25em;color:var(--gold);text-transform:uppercase}
+    .feature-copy h3{font-size:clamp(30px,4vw,48px);font-weight:normal;line-height:1.08;margin:16px 0}
+    .feature-copy p{color:#b8cfd1;line-height:1.9;font-size:16px}
+    .gallery{background:#0a2435;border-top:1px solid #ffffff12;border-bottom:1px solid #ffffff12}
+    .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .tile{min-height:210px;padding:26px;display:flex;align-items:end;background:linear-gradient(145deg,#15536b,#0c3045 60%,#071b2b);border:1px solid #ffffff18;position:relative;overflow:hidden}
+    .tile:before{content:"";position:absolute;width:180px;height:180px;border:1px solid #d9b66f55;border-radius:50%;right:-55px;top:-65px}
+    .tile h3{position:relative;margin:0;font-size:24px;font-weight:normal}
+    .tile small{display:block;font:10px Arial,sans-serif;letter-spacing:.2em;color:var(--gold);margin-bottom:10px}
+    .about{text-align:center;max-width:780px}
+    .about p{color:#b8cfd1;line-height:1.9;font-size:17px}
+    footer{border-top:1px solid #ffffff1c;padding:28px 5%;text-align:center;color:#88a7ae;font:11px Arial,sans-serif;letter-spacing:.12em}
+    @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+    @media(max-width:720px){.navlinks{gap:12px;font-size:10px}.brand{font-size:14px}.feature{grid-template-columns:1fr}.tiles{grid-template-columns:1fr}.tile{min-height:150px}.section-head{display:block}.hero{min-height:70vh}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <nav>
+      <a class="brand" href="#home">ADDTITUDE <span>PHOTOS</span></a>
+      <div class="navlinks"><a href="#gallery">Gallery</a><a href="#about">About</a></div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="eyebrow">A visual collection</div>
+        <h1>ADDTITUDE<br><span>PHOTOS</span></h1>
+        <p>Capture moments. Celebrate art. Discover stories through images.</p>
+        <a class="cta" href="#gallery">Explore the gallery</a>
+      </div>
+    </section>
+    <section id="featured">
+      <div class="section-head">
+        <div><div class="eyebrow">Featured artwork</div><h2>Oceanic Divinity</h2></div>
+        <p>A tribute to the beauty and symbolism of the oceans.</p>
+      </div>
+      <div class="feature">
+        <img src="assets/varuna-deva.png" alt="Artistic depiction of Varuna Deva, Hindu deity associated with water and oceans">
+        <div class="feature-copy">
+          <div class="kicker">Featured • Varuna Deva</div>
+          <h3>VARUNA DEVA<br>Lord of the Oceans</h3>
+          <p>Inspired by the Hindu deity associated with the waters, cosmic order and the vast oceans. This artwork celebrates the majesty, mystery and life-giving power of water.</p>
+          <a class="cta" href="#gallery">View collection</a>
+        </div>
+      </div>
+    </section>
+    <div class="gallery" id="gallery">
+      <section>
+        <div class="section-head">
+          <div><div class="eyebrow">Discover</div><h2>The Gallery</h2></div>
+          <p>A growing collection. More photographs and artwork can be added here.</p>
+        </div>
+        <div class="tiles">
+          <article class="tile"><div><small>01 / DIVINITY</small><h3>Divine Art</h3></div></article>
+          <article class="tile"><div><small>02 / NATURE</small><h3>Nature & Oceans</h3></div></article>
+          <article class="tile"><div><small>03 / MOMENTS</small><h3>Captured Moments</h3></div></article>
+        </div>
+      </section>
+    </div>
+    <section class="about" id="about">
+      <div class="eyebrow">About this space</div>
+      <h2>Every image has a story.</h2>
+      <p>ADDTITUDE PHOTOS is a personal visual gallery for artwork, photography, culture and creative discoveries. This site will grow as new images are added.</p>
+    </section>
+  </main>
+  <footer>© 2026 ADDTITUDE PHOTOS · CAPTURE MOMENTS. CREATE MEMORIES.</footer>
+</body>
+</html>
